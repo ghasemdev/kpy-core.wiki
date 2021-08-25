@@ -6,5 +6,4 @@ some of those method added from other languages and some of is extension functio
 This wiki contains the following pages:
 
 * [Introduction](https://github.com/jakode2020/kpy-core/wiki/Home) - This page
-* Getting Started
-* Frequently Asked Questions
+* [Getting Started](https://github.com/jakode2020/kpy-core/wiki/Getting-Started)
