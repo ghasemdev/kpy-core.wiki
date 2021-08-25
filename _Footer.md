@@ -1,1 +1,1 @@
-Contribute to wiki
+[Contribute to wiki](https://github.com/jakode2020/kpy-core/wiki/Contributing)
