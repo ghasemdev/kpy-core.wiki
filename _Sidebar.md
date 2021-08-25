@@ -1,1 +1,1 @@
-a
+[Contributing](https://github.com/jakode2020/kpy-core/wiki/Contributing)
