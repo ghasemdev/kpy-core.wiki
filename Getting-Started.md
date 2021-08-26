@@ -153,8 +153,25 @@ val timeAgo = (now() - 8.hour).timeAgo()
 println(timeAgo) // 8 hours ago
 ```
 ## Log
+To log in to the console, we can use the Log class and the result can be seen in the image
+```
+Log.i("This is a test")
+Log.d("This is a test")
+Log.w("This is a test")
+Log.e(Exception("This is a test"))
 
+Log.i("This is a test", tag = "someTag")
+Log.d("This is a test", tag = "someTag")
+Log.w("This is a test", tag = "someTag")
+Log.e(Exception("This is a test"), tag = "someTag")
+```
 ## Itext7
+In Persian language, when using the Itext7 library to support right alignment, you must have a license.
+
+But there is a way around it and that is to use Unicoed.
+```
+println(UnicodeConverter.toPersianUnicode("سال 1400 مبارک")) // ﮎﺭﺎﺒﻣ ۱۴۰۰ ﻝﺎﺳ
+```
 
 
 
