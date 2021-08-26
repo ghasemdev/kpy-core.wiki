@@ -12,6 +12,15 @@ This wiki contains the following pages:
 
 * [Introduction](https://github.com/jakode2020/kpy-core/wiki/Home) - This page
 * [Getting Started](https://github.com/jakode2020/kpy-core/wiki/Getting-Started)
+* [Structure](https://github.com/jakode2020/kpy-core/wiki/Structure)
+  * [Validation](https://github.com/jakode2020/kpy-core/wiki/Structure#validation)
+  * [Design Pattern](https://github.com/jakode2020/kpy-core/wiki/Structure#design-pattern)
+* [Extension Function](https://github.com/jakode2020/kpy-core/wiki/Extension-Function)
+* [Security](https://github.com/jakode2020/kpy-core/wiki/Security)
+* [Coroutines](https://github.com/jakode2020/kpy-core/wiki/Coroutines)
+* [Logging](https://github.com/jakode2020/kpy-core/wiki/Logging)
+* [Itext7](https://github.com/jakode2020/kpy-core/wiki/Itext7)
+* [Annotations](https://github.com/jakode2020/kpy-core/wiki/Annotations)
 * [Contributing](https://github.com/jakode2020/kpy-core/wiki/Contributing)
 
 ## License
