@@ -40,7 +40,7 @@ Then add the dependency
 ```
 # Getting Started
 ## Structure
-Kpy include some structure for validation and design pattern.
+Kpy include some structure for validation and design pattern. more details on [Structure](https://github.com/jakode2020/kpy-core/wiki/Structure)
 ### 1. Validation
 Password validation is one of the most widely used structures in programming. we can implement this structure easily with builder and observable pattern
 ```
@@ -152,7 +152,8 @@ println(twoDayAfter) // 29/08/2021-00:38:32
 val timeAgo = (now() - 8.hour).timeAgo()
 println(timeAgo) // 8 hours ago
 ```
-## Log
+More on [Extension Function](https://github.com/jakode2020/kpy-core/wiki/Extension-Function)
+## Logging
 To log in to the console, we can use the Log class and the result can be seen in the image
 ```
 Log.i("This is a test")
@@ -166,6 +167,8 @@ Log.w("This is a test", tag = "someTag")
 Log.e(Exception("This is a test"), tag = "someTag")
 ```
 ![log](https://github.com/jakode2020/kpy-core/blob/main/assest/log.png)
+
+More on [Logging](https://github.com/jakode2020/kpy-core/wiki/Logging)
 ## Itext7
 In Persian language, when using the Itext7 library to support right alignment, you must have a license.
 
@@ -174,6 +177,10 @@ But there is a way around it and that is to use Unicoed.
 println(UnicodeConverter.toPersianUnicode("سال 1400 مبارک")) // ﮎﺭﺎﺒﻣ ۱۴۰۰ ﻝﺎﺳ
 ```
 ![itext7](https://github.com/jakode2020/kpy-core/blob/main/assest/itext7.png)
+
+More on [Itext7](https://github.com/jakode2020/kpy-core/wiki/Itext7)
+
+Or... back to [Introduction](https://github.com/jakode2020/kpy-core/wiki)
 
 
 
