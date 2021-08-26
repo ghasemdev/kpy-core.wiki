@@ -1,5 +1,5 @@
 <div align='center'>
-    <img src="https://github.com/jakode2020/kpy-core/blob/main/kpy.png" alt="kpy logo" width="400" height="400">
+    <img src="https://github.com/jakode2020/kpy-core/blob/main/assest/kpy.png" alt="kpy logo" width="400" height="400">
 </div>
 
 
@@ -12,6 +12,7 @@ This wiki contains the following pages:
 
 * [Introduction](https://github.com/jakode2020/kpy-core/wiki/Home) - This page
 * [Getting Started](https://github.com/jakode2020/kpy-core/wiki/Getting-Started)
+* [Contributing](https://github.com/jakode2020/kpy-core/wiki/Contributing)
 
 ## License
 ```
