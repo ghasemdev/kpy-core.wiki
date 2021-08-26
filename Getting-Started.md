@@ -41,7 +41,7 @@ Then add the dependency
 # Getting Started
 ## Structure
 Kpy include some structure for validation and design pattern.
-### Validation
+### 1. Validation
 Password validation is one of the most widely used structures in programming. we can implement this structure easily with builder and observable pattern
 ```
 val password = password {
@@ -73,7 +73,7 @@ includeSpecialChar :false
 excludeWhitespace :false
 ```
 ***
-### Design Pattern
+### 2. Design Pattern
 The object pool pattern is a software creational design pattern that uses a set of initialized objects kept ready to use – a "pool" – rather than allocating and destroying them on demand.
 ```
 abstract class ObjectPool<T> {
