@@ -165,6 +165,7 @@ Log.d("This is a test", tag = "someTag")
 Log.w("This is a test", tag = "someTag")
 Log.e(Exception("This is a test"), tag = "someTag")
 ```
+![log](https://github.com/jakode2020/kpy-core/blob/main/assest/log.png)
 ## Itext7
 In Persian language, when using the Itext7 library to support right alignment, you must have a license.
 
@@ -172,6 +173,7 @@ But there is a way around it and that is to use Unicoed.
 ```
 println(UnicodeConverter.toPersianUnicode("سال 1400 مبارک")) // ﮎﺭﺎﺒﻣ ۱۴۰۰ ﻝﺎﺳ
 ```
+![itext7](https://github.com/jakode2020/kpy-core/blob/main/assest/itext7.png)
 
 
 
