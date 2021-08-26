@@ -170,7 +170,7 @@ Log.e(Exception("This is a test"), tag = "someTag")
 
 More on [Logging](https://github.com/jakode2020/kpy-core/wiki/Logging)
 ## Itext7
-In Persian language, when using the Itext7 library to support right alignment, you must have a license.
+In Persian language, when using the [Itext7](https://github.com/itext/itext7) library to support right alignment, you must have a license.
 
 But there is a way around it and that is to use Unicoed.
 ```
