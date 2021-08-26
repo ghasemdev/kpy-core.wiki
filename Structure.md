@@ -1,1 +1,3 @@
 Structure
+## Validation
+## Design Pattern
