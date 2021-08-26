@@ -6,7 +6,7 @@
 * [Extension Function](https://github.com/jakode2020/kpy-core/wiki/Extension-Function)
 * [Security](https://github.com/jakode2020/kpy-core/wiki/Security)
 * [Coroutines](https://github.com/jakode2020/kpy-core/wiki/Coroutines)
-* [Log](https://github.com/jakode2020/kpy-core/wiki/Log)
+* [Logging](https://github.com/jakode2020/kpy-core/wiki/Logging)
 * [Itext7](https://github.com/jakode2020/kpy-core/wiki/Itext7)
 * [Annotations](https://github.com/jakode2020/kpy-core/wiki/Annotations)
 * [Contributing](https://github.com/jakode2020/kpy-core/wiki/Contributing)
