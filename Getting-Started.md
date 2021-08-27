@@ -1,5 +1,8 @@
 # Download
-![gradle](https://cdn.spark.app/media/launchable/image/gradle_ddrgq7w_w720.png)
+<div align='center'>
+    <img src="https://cdn.spark.app/media/launchable/image/gradle_ddrgq7w_w720.png" alt="gradle">
+</div>
+
 ### Gradle Setup
 If you're using of Gradle Groovy, add the following to your ```build.gradle``` file.
 ```
@@ -21,7 +24,11 @@ dependencies {
 }
 ```
 ***
-![maven](https://604223-1956433-raikfcquaxqncofqfm.stackpathdns.com/wp-content/uploads/2017/07/maven-logo.jpg)
+
+<div align='center'>
+    <img src="https://604223-1956433-raikfcquaxqncofqfm.stackpathdns.com/wp-content/uploads/2017/07/maven-logo.jpg" alt="maven">
+</div>
+
 ### Maven Setup
 If you're using of Maven, add the following to your ```build.gradle``` file.
 ```
@@ -168,7 +175,10 @@ Log.d("This is a test", tag = "someTag")
 Log.w("This is a test", tag = "someTag")
 Log.e(Exception("This is a test"), tag = "someTag")
 ```
-![log](https://github.com/jakode2020/kpy-core/blob/main/assest/log.png)
+
+<div align='center'>
+    <img src="https://github.com/jakode2020/kpy-core/blob/main/assest/log.png" alt="log">
+</div>
 
 More on [Logging](https://github.com/jakode2020/kpy-core/wiki/Logging)
 ## Itext7
