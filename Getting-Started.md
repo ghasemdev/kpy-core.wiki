@@ -1,6 +1,6 @@
 # Download
 <div align='center'>
-    <img src="https://cdn.spark.app/media/launchable/image/gradle_ddrgq7w_w720.png" alt="gradle">
+    <img src="https://cdn.spark.app/media/launchable/image/gradle_ddrgq7w_w720.png" alt="Gradle" width="800" height="400">
 </div>
 
 ### Gradle Setup
@@ -26,7 +26,7 @@ dependencies {
 ***
 
 <div align='center'>
-    <img src="https://604223-1956433-raikfcquaxqncofqfm.stackpathdns.com/wp-content/uploads/2017/07/maven-logo.jpg" alt="maven">
+    <img src="http://naveenautomationlabs.com/wp-content/uploads/2020/05/Kak-ustanovit-Maven-na-Ubuntu-16.04.png" alt="Maven" width="800" height="400">
 </div>
 
 ### Maven Setup
@@ -177,7 +177,7 @@ Log.e(Exception("This is a test"), tag = "someTag")
 ```
 
 <div align='center'>
-    <img src="https://github.com/jakode2020/kpy-core/blob/main/assest/log.png" alt="log">
+    <img src="https://github.com/jakode2020/kpy-core/blob/main/assest/log.png" alt="Logging">
 </div>
 
 More on [Logging](https://github.com/jakode2020/kpy-core/wiki/Logging)
