@@ -50,6 +50,11 @@ Then add the dependency
 # Getting Started
 ## Structure
 Kpy include some structure for validation and design pattern. more details on [Structure](https://github.com/jakode2020/kpy-core/wiki/Structure)
+
+<div align='center'>
+    <img src="https://media-exp1.licdn.com/dms/image/C4D12AQGmA4yP2kmkgg/article-cover_image-shrink_423_752/0/1538124361237?e=1635379200&v=beta&t=eLIu50x1zHhtmtWTK1epyg9wmWFCdo28jMEJA94x3nk" alt="Validation" width="800" height="400">
+</div>
+
 ### 1. Validation
 Password validation is one of the most widely used structures in programming. we can implement this structure easily with builder and observable pattern
 ```
@@ -82,6 +87,11 @@ includeSpecialChar :false
 excludeWhitespace :false
 ```
 ***
+
+<div align='center'>
+    <img src="https://www.zilliondesigns.com/blog/wp-content/uploads/Pattern-Logos.jpg" alt="Design Pattern" width="800" height="400">
+</div>
+
 ### 2. Design Pattern
 The object pool pattern is a software creational design pattern that uses a set of initialized objects kept ready to use – a "pool" – rather than allocating and destroying them on demand.
 ```
