@@ -1,4 +1,5 @@
 # Download
+![gradle](https://cdn.spark.app/media/launchable/image/gradle_ddrgq7w_w720.png)
 ### Gradle Setup
 If you're using of Gradle Groovy, add the following to your ```build.gradle``` file.
 ```
@@ -20,6 +21,7 @@ dependencies {
 }
 ```
 ***
+![maven](https://604223-1956433-raikfcquaxqncofqfm.stackpathdns.com/wp-content/uploads/2017/07/maven-logo.jpg)
 ### Maven Setup
 If you're using of Maven, add the following to your ```build.gradle``` file.
 ```
